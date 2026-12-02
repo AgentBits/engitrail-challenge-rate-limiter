@@ -1,0 +1,20 @@
+{
+  "name": "engitrail-challenge-rate-limiter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiTrail practice challenge: a token-bucket rate limiter for a login endpoint.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}
