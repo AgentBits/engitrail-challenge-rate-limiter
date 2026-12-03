@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "EngiTrail practice challenge: a token-bucket rate limiter for a login endpoint.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=20"
